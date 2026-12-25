@@ -1329,6 +1329,14 @@ button {
   filter: brightness(0) invert(1);
   opacity: 1;
 }
+/* A logo whose shapes the white filter would merge ships its own dark file. */
+.plogo .pl-dark,
+[data-theme="dark"] .plogo .pl-light {
+  display: none;
+}
+[data-theme="dark"] .plogo .pl-dark {
+  display: block;
+}
 .logo-next {
   margin-top: 34px;
   text-align: center;
